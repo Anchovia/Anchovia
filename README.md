@@ -22,6 +22,7 @@
 
 [![Stars](https://img.shields.io/github/stars/Anchovia/noslog?style=flat-square&label=%E2%98%85&labelColor=24292f&color=24292f)](https://github.com/Anchovia/noslog/stargazers)
 [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Anchovia/noslog)
+[![Latest release](https://img.shields.io/github/v/release/Anchovia/noslog?label=release)](https://github.com/Anchovia/noslog/releases)
 [![Website](https://img.shields.io/badge/Website-24292f?style=flat-square)](https://noslog.app/ko)
 
 ---
@@ -32,7 +33,8 @@ DJMAX RESPECT V 플레이를 기록하고 분석하는 도구입니다. 입력 �
 
 [![Stars](https://img.shields.io/github/stars/Anchovia/beatscope?style=flat-square&label=%E2%98%85&labelColor=24292f&color=24292f)](https://github.com/Anchovia/beatscope/stargazers)
 [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Anchovia/beatscope)
-[![Download](https://img.shields.io/badge/Download-24292f?style=flat-square)](https://github.com/Anchovia/beatscope/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Anchovia/beatscope)](https://github.com/Anchovia/beatscope/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Anchovia/beatscope/total)](https://github.com/Anchovia/beatscope/releases)
 
 ---
 
