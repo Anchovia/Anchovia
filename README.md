@@ -35,24 +35,3 @@ DJMAX RESPECT V 플레이를 기록하고 분석하는 도구입니다. 입력 �
 [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Anchovia/beatscope)
 [![Release](https://img.shields.io/github/v/release/Anchovia/beatscope)](https://github.com/Anchovia/beatscope/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Anchovia/beatscope/total)](https://github.com/Anchovia/beatscope/releases)
-
----
-
-### Adaptive SMAA
-
-SMAA의 Spatial 및 Temporal AA를 최적화하는 연구 프로젝트입니다.
-
-[![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Anchovia/Adaptive-SMAA)
-
-## Dashboard
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=Anchovia&show_icons=true&theme=github_dark&hide_border=true" width="100%" alt="GitHub Stats">
-    </td>
-    <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com/?user=Anchovia&theme=github-dark-blue&hide_border=true" width="100%" alt="GitHub Streak">
-    </td>
-  </tr>
-</table>
